@@ -1,0 +1,556 @@
+{
+  "counts": {
+    "architecture": 2,
+    "cultural": 14,
+    "historical_place": 31,
+    "market": 12,
+    "museum": 20,
+    "nature": 17,
+    "religious_site": 2,
+    "restaurant": 2,
+    "shopping": 1,
+    "viewpoint": 3
+  },
+  "categories": {
+    "architecture": [
+      {
+        "id": "tower",
+        "name": "Tower",
+        "source_id": "5914108488"
+      },
+      {
+        "id": "bab_nkob",
+        "name": "Bab Nkob",
+        "source_id": "126153254"
+      }
+    ],
+    "cultural": [
+      {
+        "id": "bab_ghemat",
+        "name": "Bab Ghemat",
+        "source_id": "385205622"
+      },
+      {
+        "id": "horse_drawn_carriages",
+        "name": "Horse Drawn Carriages",
+        "source_id": "4852113225"
+      },
+      {
+        "id": "souk_el_jadid",
+        "name": "Souk El Jadid",
+        "source_id": "5243357923"
+      },
+      {
+        "id": "derb_essamour",
+        "name": "derb essamour",
+        "source_id": "5469548721"
+      },
+      {
+        "id": "foundour_el_amir",
+        "name": "foundour el amir",
+        "source_id": "5469548821"
+      },
+      {
+        "id": "souk_des_teinturiers",
+        "name": "Souk des teinturiers",
+        "source_id": "5613547523"
+      },
+      {
+        "id": "medina",
+        "name": "Medina",
+        "source_id": "6240963485"
+      },
+      {
+        "id": "jardin_de_l_agdal",
+        "name": "Jardin de l'Agdal",
+        "source_id": "6331506985"
+      },
+      {
+        "id": "entrance_to_tanneries_guide",
+        "name": "Entrance to tanneries (guide)",
+        "source_id": "6980909385"
+      },
+      {
+        "id": "tinsmiths_square",
+        "name": "Tinsmiths Square",
+        "source_id": "14071629301"
+      },
+      {
+        "id": "palais_royal",
+        "name": "Palais Royal",
+        "source_id": "14341919413"
+      },
+      {
+        "id": "medersa_ben_youssef",
+        "name": "Medersa Ben Youssef",
+        "source_id": "1770461"
+      },
+      {
+        "id": "rahba_kedima_square",
+        "name": "Rahba Kedima Square",
+        "source_id": "15164098"
+      },
+      {
+        "id": "cimeti_re_juif_miaara",
+        "name": "Cimetière Juif Miaara",
+        "source_id": "46584518"
+      }
+    ],
+    "historical_place": [
+      {
+        "id": "bab_ksiba",
+        "name": "Bab Ksiba",
+        "source_id": "374128433"
+      },
+      {
+        "id": "bab_agnaou",
+        "name": "Bab Agnaou باب أكناو",
+        "source_id": "374299688"
+      },
+      {
+        "id": "bab_aylan",
+        "name": "Bab Aylan",
+        "source_id": "385205623"
+      },
+      {
+        "id": "m_morial_yves_saint_laurent",
+        "name": "Mémorial Yves Saint Laurent نصب تذكاري إيف سانت لورينت",
+        "source_id": "1749790104"
+      },
+      {
+        "id": "bab_el_aghdar",
+        "name": "Bab el Aghdar",
+        "source_id": "2590711359"
+      },
+      {
+        "id": "bab_laksour",
+        "name": "Bab Laksour",
+        "source_id": "3027265853"
+      },
+      {
+        "id": "place_djemaa_el_fna",
+        "name": "Place Djemaa el-Fna ساحة جامع الفناء",
+        "source_id": "3733264423"
+      },
+      {
+        "id": "bab_debbagh",
+        "name": "Bab Debbagh",
+        "source_id": "4244234006"
+      },
+      {
+        "id": "tomb_of_abdelaziz_al_tebaa",
+        "name": "Tomb of Abdelaziz al-Tebaa",
+        "source_id": "5318856745"
+      },
+      {
+        "id": "tomb_of_qadi_ayad",
+        "name": "Tomb of Qadi Ayad",
+        "source_id": "5734183837"
+      },
+      {
+        "id": "tombe_de_sidi_bel_abbas",
+        "name": "Tombe de Sidi Bel Abbas",
+        "source_id": "5734187272"
+      },
+      {
+        "id": "tomb_of_sidi_mohammed_ben_slimane_al_jazouli",
+        "name": "Tomb of Sidi Mohammed Ben Slimane Al-Jazouli",
+        "source_id": "5734277151"
+      },
+      {
+        "id": "tomb_of_sidi_abdellah_el_ghazouani",
+        "name": "Tomb of Sidi Abdellah El Ghazouani",
+        "source_id": "5734288665"
+      },
+      {
+        "id": "bab_el_khemis",
+        "name": "Bab el Khemis",
+        "source_id": "9959969017"
+      },
+      {
+        "id": "palais_el_badi",
+        "name": "Palais El Badi قصر البديع",
+        "source_id": "3241554"
+      },
+      {
+        "id": "palais_bahia",
+        "name": "Palais Bahia قصر الباهية",
+        "source_id": "7117612"
+      },
+      {
+        "id": "palais_youssef_ben_tachfine",
+        "name": "Palais Youssef Ben Tachfine",
+        "source_id": "7503094"
+      },
+      {
+        "id": "bab_doukkala",
+        "name": "Bab Doukkala",
+        "source_id": "126153361"
+      },
+      {
+        "id": "lalla_zahra_bin_alkouch",
+        "name": "Lalla Zahra Bin Alkouch",
+        "source_id": "328777817"
+      },
+      {
+        "id": "sidi_sfej",
+        "name": "Sidi Sfej",
+        "source_id": "572370684"
+      },
+      {
+        "id": "almoravid_koubba",
+        "name": "Almoravid Koubba القبة المرابطية",
+        "source_id": "614070192"
+      },
+      {
+        "id": "sidi_jabr",
+        "name": "Sidi Jabr",
+        "source_id": "755654849"
+      },
+      {
+        "id": "sidi_ech_chiffaj",
+        "name": "Sidi Ech Chiffaj",
+        "source_id": "755946163"
+      },
+      {
+        "id": "sidi_ahmed_bin_mohammed",
+        "name": "Sidi Ahmed Bin Mohammed",
+        "source_id": "758439829"
+      },
+      {
+        "id": "sidi_abdelaziz_amsfah",
+        "name": "Sidi Abdelaziz Amsfah",
+        "source_id": "758439830"
+      },
+      {
+        "id": "sidi_bou_amar",
+        "name": "Sidi Bou 'Amar",
+        "source_id": "758755656"
+      },
+      {
+        "id": "sidi_am_ra",
+        "name": "Sidi 'Amâra",
+        "source_id": "759444136"
+      },
+      {
+        "id": "lalla_fatima_al_nasiriyah",
+        "name": "Lalla Fatima al Nasiriyah",
+        "source_id": "759444137"
+      },
+      {
+        "id": "sidi_souhaili",
+        "name": "Sidi Souhaili",
+        "source_id": "759444138"
+      },
+      {
+        "id": "sidi_ali_bil_kasim",
+        "name": "Sidi Ali Bil Kasim",
+        "source_id": "1349808882"
+      },
+      {
+        "id": "bab_hmar",
+        "name": "Bab Hmar",
+        "source_id": "1447124273"
+      }
+    ],
+    "market": [
+      {
+        "id": "souika_boussekri",
+        "name": "Souika Boussekri",
+        "source_id": "2331294201"
+      },
+      {
+        "id": "souk_el_maasi",
+        "name": "Souk el Maasi",
+        "source_id": "3370583723"
+      },
+      {
+        "id": "souk_des_maroquiniers",
+        "name": "Souk des maroquiniers",
+        "source_id": "3370584841"
+      },
+      {
+        "id": "souq_el_kessabine",
+        "name": "Souq El Kessabine",
+        "source_id": "3370584893"
+      },
+      {
+        "id": "mi_ara",
+        "name": "Miâara",
+        "source_id": "3593980446"
+      },
+      {
+        "id": "march_l_gumes_et_fruits",
+        "name": "Marché légumes et fruits",
+        "source_id": "4011733182"
+      },
+      {
+        "id": "central_souqs",
+        "name": "central souqs",
+        "source_id": "5457796223"
+      },
+      {
+        "id": "carpet_souq",
+        "name": "carpet souq",
+        "source_id": "5469651023"
+      },
+      {
+        "id": "souk_ableuh",
+        "name": "Souk Ableuh",
+        "source_id": "6475678436"
+      },
+      {
+        "id": "pla_a_de_jemaa_el_fna",
+        "name": "Plaça de Jemaa El Fna",
+        "source_id": "7487205"
+      },
+      {
+        "id": "bijouterie_ouadia",
+        "name": "Bijouterie Ouadia",
+        "source_id": "47057124"
+      },
+      {
+        "id": "marche_central",
+        "name": "Marche Central",
+        "source_id": "369523444"
+      }
+    ],
+    "museum": [
+      {
+        "id": "mus_e_tiskiwin",
+        "name": "Musée Tiskiwin",
+        "source_id": "660578117"
+      },
+      {
+        "id": "mus_e_du_parfum",
+        "name": "Musée du Parfum",
+        "source_id": "1749842345"
+      },
+      {
+        "id": "dar_bellarj",
+        "name": "Dar Bellarj دار بلارج",
+        "source_id": "4595267208"
+      },
+      {
+        "id": "zimroda_art_s_galerie",
+        "name": "Zimroda Art's Galerie",
+        "source_id": "4595268267"
+      },
+      {
+        "id": "mus_e_de_la_musique",
+        "name": "Musée de la Musique",
+        "source_id": "4595271890"
+      },
+      {
+        "id": "maison_de_la_photographie",
+        "name": "Maison de la Photographie",
+        "source_id": "4838054203"
+      },
+      {
+        "id": "synagogue_laazama",
+        "name": "Synagogue Laazama",
+        "source_id": "5365982121"
+      },
+      {
+        "id": "mus_e_dar_el_bacha",
+        "name": "Musée Dar El Bacha\n دار الباشا",
+        "source_id": "5744334021"
+      },
+      {
+        "id": "macma_mus_e_de_l_art_et_la_culture_de_marrakech",
+        "name": "MACMA - Musée de l'art et la culture de Marrakech",
+        "source_id": "6389240197"
+      },
+      {
+        "id": "cm_art_gallery",
+        "name": "CM Art Gallery",
+        "source_id": "6913357586"
+      },
+      {
+        "id": "dar_zniber",
+        "name": "Dar Zniber",
+        "source_id": "6980909285"
+      },
+      {
+        "id": "monde_des_arts_de_la_parure_map",
+        "name": "Monde des Arts de la Parure (MAP)",
+        "source_id": "11449375969"
+      },
+      {
+        "id": "galerie_sinya_28",
+        "name": "Galerie Sinya 28",
+        "source_id": "11940269969"
+      },
+      {
+        "id": "subhan_art_gallery_marrakech",
+        "name": "Subhan Art Gallery Marrakech",
+        "source_id": "11966228283"
+      },
+      {
+        "id": "mus_e_de_marrakech",
+        "name": "Musée de Marrakech متحف مراكش",
+        "source_id": "4627685"
+      },
+      {
+        "id": "tombeaux_saadiens",
+        "name": "Tombeaux Saadiens ضريح السعديين",
+        "source_id": "15662474"
+      },
+      {
+        "id": "mus_e_dar_si_sa_d",
+        "name": "Musée Dar Si Saïd متحف دار السي سعيد",
+        "source_id": "42839736"
+      },
+      {
+        "id": "mus_e_berb_re",
+        "name": "Musée Berbère",
+        "source_id": "131716196"
+      },
+      {
+        "id": "mus_e_jama_el_fna_du_patrimoine_immat_riel",
+        "name": "Musée Jamaâ el-Fna du patrimoine immatériel",
+        "source_id": "476368906"
+      },
+      {
+        "id": "mus_e_yves_saint_laurent",
+        "name": "Musée Yves Saint Laurent",
+        "source_id": "672043449"
+      }
+    ],
+    "nature": [
+      {
+        "id": "parc_docking_of_star",
+        "name": "Parc Docking Of Star",
+        "source_id": "8281731"
+      },
+      {
+        "id": "jardin_sidi_hmed_el_kamel",
+        "name": "Jardin Sidi Hmed El Kamel",
+        "source_id": "28250264"
+      },
+      {
+        "id": "arset_el_bilk",
+        "name": "Arset El Bilk عرصة البيلك",
+        "source_id": "28250312"
+      },
+      {
+        "id": "jardin_majorelle",
+        "name": "Jardin Majorelle حديقة ماجوريل",
+        "source_id": "41922120"
+      },
+      {
+        "id": "jardin_de_bab_el_khemis",
+        "name": "Jardin de Bab el Khemis",
+        "source_id": "46719501"
+      },
+      {
+        "id": "royal_residence_garden",
+        "name": "Royal residence garden",
+        "source_id": "46735664"
+      },
+      {
+        "id": "park_harti",
+        "name": "Park Harti",
+        "source_id": "58120142"
+      },
+      {
+        "id": "dar_el_bacha",
+        "name": "Dar El Bacha دار الباشا",
+        "source_id": "102739972"
+      },
+      {
+        "id": "place_el_mourabitene",
+        "name": "Place El Mourabitene",
+        "source_id": "108641671"
+      },
+      {
+        "id": "cyber_parc_arsat_moulay_abdeslam",
+        "name": "Cyber Parc Arsat Moulay Abdeslam",
+        "source_id": "126302813"
+      },
+      {
+        "id": "ouled_ben_sebaa",
+        "name": "Ouled Ben sebaa",
+        "source_id": "126306375"
+      },
+      {
+        "id": "jardins_de_la_mamounia",
+        "name": "Jardins de La Mamounia",
+        "source_id": "126306407"
+      },
+      {
+        "id": "jardin_sidi_mimoun",
+        "name": "Jardin Sidi Mimoun",
+        "source_id": "217754578"
+      },
+      {
+        "id": "parc_lalla_hasna",
+        "name": "Parc Lalla Hasna",
+        "source_id": "364290838"
+      },
+      {
+        "id": "koutoubia_gardens",
+        "name": "Koutoubia Gardens",
+        "source_id": "435129470"
+      },
+      {
+        "id": "le_jardin_secret",
+        "name": "Le Jardin Secret",
+        "source_id": "448190360"
+      },
+      {
+        "id": "jardin_des_agrumes",
+        "name": "Jardin des agrumes",
+        "source_id": "672045278"
+      }
+    ],
+    "religious_site": [
+      {
+        "id": "mosqu_e_sidi_ben_slimane_el_jazouli",
+        "name": "Mosquée Sidi Ben Slimane El Jazouli مسجد سيدي بن سليمان الجزولي",
+        "source_id": "1840005032"
+      },
+      {
+        "id": "marrakech_international_protestant_church",
+        "name": "Marrakech International Protestant Church",
+        "source_id": "6451785785"
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "dar_cherifa",
+        "name": "Dar Cherifa",
+        "source_id": "4595269910"
+      },
+      {
+        "id": "sidi_barbouchi",
+        "name": "Sidi Barbouchi",
+        "source_id": "755946162"
+      }
+    ],
+    "shopping": [
+      {
+        "id": "quartier_des_tanneurs",
+        "name": "Quartier des tanneurs",
+        "source_id": "2284525756"
+      }
+    ],
+    "viewpoint": [
+      {
+        "id": "concerie",
+        "name": "Concerie",
+        "source_id": "4841961021"
+      },
+      {
+        "id": "tannery",
+        "name": "Tannery",
+        "source_id": "6173217485"
+      },
+      {
+        "id": "nice_view_on_the_atlas_mountains_from_the_food_court_terasse",
+        "name": "Nice view on the Atlas mountains from the Food Court Terasse",
+        "source_id": "7236833385"
+      }
+    ]
+  }
+}

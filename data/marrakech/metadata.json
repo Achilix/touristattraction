@@ -1,0 +1,71 @@
+{
+  "study_area": "C:\\Users\\hatim\\OneDrive\\Desktop\\ai\\data\\marrakech\\study_area.geojson",
+  "retrieved_at": "2026-12-05",
+  "sources": [
+    {
+      "provider": "OpenStreetMap",
+      "license": "ODbL",
+      "attribution": "© OpenStreetMap contributors"
+    }
+  ],
+  "tags": {
+    "tourism": [
+      "attraction",
+      "museum",
+      "gallery",
+      "viewpoint"
+    ],
+    "historic": true,
+    "leisure": [
+      "garden",
+      "park"
+    ],
+    "amenity": [
+      "marketplace",
+      "arts_centre"
+    ]
+  },
+  "raw_poi_count": 275,
+  "network_node_count": 8393,
+  "network_edge_count": 22584,
+  "walking_speed_assumptions_kmh": {
+    "footway": 4.5,
+    "pedestrian": 4.0,
+    "path": 4.0,
+    "steps": 2.5,
+    "fallback": 4.5
+  },
+  "mobility_area": "C:\\Users\\hatim\\OneDrive\\Desktop\\ai\\data\\marrakech\\mobility_area.geojson",
+  "network_generated_at": "2026-12-05",
+  "walking_network": {
+    "provider": "OpenStreetMap via OSMnx",
+    "nodes": 20662,
+    "edges": 59192,
+    "speed_assumptions_kmh": {
+      "footway": 4.5,
+      "pedestrian": 4.0,
+      "path": 4.0,
+      "steps": 2.5,
+      "fallback": 4.5
+    },
+    "speed_model": "walking speeds assigned to every highway class",
+    "time_weights_recalculated_at": "2026-12-05"
+  },
+  "driving_network": {
+    "provider": "OpenStreetMap via OSMnx",
+    "nodes": 12324,
+    "edges": 34262,
+    "speed_assumptions_kmh": {
+      "motorway": 90,
+      "trunk": 70,
+      "primary": 50,
+      "secondary": 40,
+      "tertiary": 35,
+      "residential": 30,
+      "unclassified": 30,
+      "living_street": 15,
+      "service": 15,
+      "fallback": 30
+    }
+  }
+}

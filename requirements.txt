@@ -1,0 +1,9 @@
+osmnx
+geopandas
+pandas
+scikit-learn
+networkx
+requests
+pytest
+fastapi
+uvicorn

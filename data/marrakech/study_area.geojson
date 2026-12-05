@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "Marrakech Medina and central area"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-8.0200, 31.6050],
+          [-7.9600, 31.6050],
+          [-7.9600, 31.6500],
+          [-8.0200, 31.6500],
+          [-8.0200, 31.6050]
+        ]]
+      }
+    }
+  ]
+}

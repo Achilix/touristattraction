@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "Marrakech airport and central mobility area"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-8.0600, 31.5900],
+          [-7.9600, 31.5900],
+          [-7.9600, 31.6700],
+          [-8.0600, 31.6700],
+          [-8.0600, 31.5900]
+        ]]
+      }
+    }
+  ]
+}

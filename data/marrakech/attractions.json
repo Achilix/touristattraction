@@ -1,0 +1,3756 @@
+{
+  "attractions": [
+    {
+      "id": "bab_ksiba",
+      "name": "Bab Ksiba",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6122249,
+        "lon": -7.9893431
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "374128433",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_agnaou",
+      "name": "Bab Agnaou باب أكناو",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.617542,
+        "lon": -7.9906837
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "374299688",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_ghemat",
+      "name": "Bab Ghemat",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.623849,
+        "lon": -7.974582
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "385205622",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_aylan",
+      "name": "Bab Aylan",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6299321,
+        "lon": -7.9734982
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "385205623",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mus_e_tiskiwin",
+      "name": "Musée Tiskiwin",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6222731,
+        "lon": -7.984071
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "660578117",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "m_morial_yves_saint_laurent",
+      "name": "Mémorial Yves Saint Laurent نصب تذكاري إيف سانت لورينت",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.641388,
+        "lon": -8.0033588
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "1749790104",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mus_e_du_parfum",
+      "name": "Musée du Parfum",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6339325,
+        "lon": -7.9881435
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "1749842345",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mosqu_e_sidi_ben_slimane_el_jazouli",
+      "name": "Mosquée Sidi Ben Slimane El Jazouli مسجد سيدي بن سليمان الجزولي",
+      "category": "religious_site",
+      "coordinates": {
+        "lat": 31.6361073,
+        "lon": -7.9916449
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "1840005032",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "religious_site",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "quartier_des_tanneurs",
+      "name": "Quartier des tanneurs",
+      "category": "shopping",
+      "coordinates": {
+        "lat": 31.6337142,
+        "lon": -7.9788746
+      },
+      "interests": [
+        "shopping",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "2284525756",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "shopping",
+        "interests": [
+          "shopping",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "souika_boussekri",
+      "name": "Souika Boussekri",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.6251905,
+        "lon": -7.9732532
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "2331294201",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_el_aghdar",
+      "name": "Bab el Aghdar",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6122953,
+        "lon": -7.983558
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "2590711359",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_laksour",
+      "name": "Bab Laksour",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6271951,
+        "lon": -7.9933093
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "3027265853",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "souk_el_maasi",
+      "name": "Souk el Maasi",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.6289761,
+        "lon": -7.9872974
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "3370583723",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "souk_des_maroquiniers",
+      "name": "Souk des maroquiniers",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.6294598,
+        "lon": -7.9873271
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "3370584841",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "souq_el_kessabine",
+      "name": "Souq El Kessabine",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.6270836,
+        "lon": -7.9867229
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "3370584893",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mi_ara",
+      "name": "Miâara",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.6193869,
+        "lon": -7.9801803
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "3593980446",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "place_djemaa_el_fna",
+      "name": "Place Djemaa el-Fna ساحة جامع الفناء",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.62542,
+        "lon": -7.9889053
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "3733264423",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "march_l_gumes_et_fruits",
+      "name": "Marché légumes et fruits",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.630222,
+        "lon": -7.9859931
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4011733182",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_debbagh",
+      "name": "Bab Debbagh",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6341026,
+        "lon": -7.9785922
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4244234006",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "dar_bellarj",
+      "name": "Dar Bellarj دار بلارج",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6321829,
+        "lon": -7.9865567
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4595267208",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "zimroda_art_s_galerie",
+      "name": "Zimroda Art's Galerie",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.631623,
+        "lon": -7.9910246
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4595268267",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "dar_cherifa",
+      "name": "Dar Cherifa",
+      "category": "restaurant",
+      "coordinates": {
+        "lat": 31.629188,
+        "lon": -7.9902862
+      },
+      "interests": [
+        "food",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4595269910",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "restaurant",
+        "interests": [
+          "food",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mus_e_de_la_musique",
+      "name": "Musée de la Musique",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6293595,
+        "lon": -7.9887794
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4595271890",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "maison_de_la_photographie",
+      "name": "Maison de la Photographie",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6319862,
+        "lon": -7.9843668
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4838054203",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "concerie",
+      "name": "Concerie",
+      "category": "viewpoint",
+      "coordinates": {
+        "lat": 31.6334052,
+        "lon": -7.9804597
+      },
+      "interests": [
+        "architecture",
+        "nature",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4841961021",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "viewpoint",
+        "interests": [
+          "architecture",
+          "nature",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "horse_drawn_carriages",
+      "name": "Horse Drawn Carriages",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6246819,
+        "lon": -7.9913199
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4852113225",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "souk_el_jadid",
+      "name": "Souk El Jadid",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6265304,
+        "lon": -7.9884385
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5243357923",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "tomb_of_abdelaziz_al_tebaa",
+      "name": "Tomb of Abdelaziz al-Tebaa",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6320638,
+        "lon": -7.9890194
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5318856745",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "synagogue_laazama",
+      "name": "Synagogue Laazama",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6200729,
+        "lon": -7.9823034
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5365982121",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "central_souqs",
+      "name": "central souqs",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.6303,
+        "lon": -7.9874645
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5457796223",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "derb_essamour",
+      "name": "derb essamour",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6329775,
+        "lon": -7.9979234
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5469548721",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "foundour_el_amir",
+      "name": "foundour el amir",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6315265,
+        "lon": -7.990746
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5469548821",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "carpet_souq",
+      "name": "carpet souq",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.6292412,
+        "lon": -7.9873428
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5469651023",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "souk_des_teinturiers",
+      "name": "Souk des teinturiers",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6303658,
+        "lon": -7.9885774
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5613547523",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "tomb_of_qadi_ayad",
+      "name": "Tomb of Qadi Ayad",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6294019,
+        "lon": -7.9742134
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5734183837",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "tombe_de_sidi_bel_abbas",
+      "name": "Tombe de Sidi Bel Abbas",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6390485,
+        "lon": -7.9908005
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5734187272",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "tomb_of_sidi_mohammed_ben_slimane_al_jazouli",
+      "name": "Tomb of Sidi Mohammed Ben Slimane Al-Jazouli",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6364508,
+        "lon": -7.9919072
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5734277151",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "tomb_of_sidi_abdellah_el_ghazouani",
+      "name": "Tomb of Sidi Abdellah El Ghazouani",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6274485,
+        "lon": -7.9912906
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5734288665",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mus_e_dar_el_bacha",
+      "name": "Musée Dar El Bacha\n دار الباشا",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6313866,
+        "lon": -7.9923528
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5744334021",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "tower",
+      "name": "Tower",
+      "category": "architecture",
+      "coordinates": {
+        "lat": 31.6310679,
+        "lon": -7.9904334
+      },
+      "interests": [
+        "architecture",
+        "history",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "5914108488",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "architecture",
+        "interests": [
+          "architecture",
+          "history",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "tannery",
+      "name": "Tannery",
+      "category": "viewpoint",
+      "coordinates": {
+        "lat": 31.6329976,
+        "lon": -7.9811766
+      },
+      "interests": [
+        "architecture",
+        "nature",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "6173217485",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "viewpoint",
+        "interests": [
+          "architecture",
+          "nature",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "medina",
+      "name": "Medina",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6326717,
+        "lon": -7.9908616
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "6240963485",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "jardin_de_l_agdal",
+      "name": "Jardin de l'Agdal",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6121828,
+        "lon": -7.9796939
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "6331506985",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "macma_mus_e_de_l_art_et_la_culture_de_marrakech",
+      "name": "MACMA - Musée de l'art et la culture de Marrakech",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6347084,
+        "lon": -8.0141442
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "6389240197",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "marrakech_international_protestant_church",
+      "name": "Marrakech International Protestant Church",
+      "category": "religious_site",
+      "coordinates": {
+        "lat": 31.6325467,
+        "lon": -8.0104961
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "6451785785",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "religious_site",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "souk_ableuh",
+      "name": "Souk Ableuh",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.6270286,
+        "lon": -7.9878047
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "6475678436",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "cm_art_gallery",
+      "name": "CM Art Gallery",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6341474,
+        "lon": -8.0137539
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "6913357586",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "dar_zniber",
+      "name": "Dar Zniber",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6215749,
+        "lon": -7.9842542
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "6980909285",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "entrance_to_tanneries_guide",
+      "name": "Entrance to tanneries (guide)",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6323633,
+        "lon": -7.9774563
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "6980909385",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "nice_view_on_the_atlas_mountains_from_the_food_court_terasse",
+      "name": "Nice view on the Atlas mountains from the Food Court Terasse",
+      "category": "viewpoint",
+      "coordinates": {
+        "lat": 31.6177801,
+        "lon": -8.0103506
+      },
+      "interests": [
+        "architecture",
+        "nature",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "7236833385",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "viewpoint",
+        "interests": [
+          "architecture",
+          "nature",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_el_khemis",
+      "name": "Bab el Khemis",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6391004,
+        "lon": -7.9858434
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "9959969017",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "monde_des_arts_de_la_parure_map",
+      "name": "Monde des Arts de la Parure (MAP)",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6186692,
+        "lon": -7.9879731
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "11449375969",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "galerie_sinya_28",
+      "name": "Galerie Sinya 28",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6361667,
+        "lon": -8.0117245
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "11940269969",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "subhan_art_gallery_marrakech",
+      "name": "Subhan Art Gallery Marrakech",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6303456,
+        "lon": -7.9898554
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "11966228283",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "tinsmiths_square",
+      "name": "Tinsmiths Square",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6196153,
+        "lon": -7.9847699
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "14071629301",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "palais_royal",
+      "name": "Palais Royal",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.6139127,
+        "lon": -7.9831089
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "14341919413",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "medersa_ben_youssef",
+      "name": "Medersa Ben Youssef",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.631954182352942,
+        "lon": -7.98633301764706
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "1770461",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "palais_el_badi",
+      "name": "Palais El Badi قصر البديع",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.618100016,
+        "lon": -7.985594608
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "3241554",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mus_e_de_marrakech",
+      "name": "Musée de Marrakech متحف مراكش",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.63156832,
+        "lon": -7.98610832
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "4627685",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "palais_bahia",
+      "name": "Palais Bahia قصر الباهية",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6215183875,
+        "lon": -7.982166741666667
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "7117612",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "pla_a_de_jemaa_el_fna",
+      "name": "Plaça de Jemaa El Fna",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.624941619999998,
+        "lon": -7.9884344
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "7487205",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "palais_youssef_ben_tachfine",
+      "name": "Palais Youssef Ben Tachfine",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.62128961818182,
+        "lon": -7.993734718181818
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "7503094",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "parc_docking_of_star",
+      "name": "Parc Docking Of Star",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.639040242857142,
+        "lon": -7.998901285714285
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "8281731",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "tombeaux_saadiens",
+      "name": "Tombeaux Saadiens ضريح السعديين",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.6172723,
+        "lon": -7.988538961538461
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "15662474",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "rahba_kedima_square",
+      "name": "Rahba Kedima Square",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.62893739411765,
+        "lon": -7.987081005882353
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "15164098",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "jardin_sidi_hmed_el_kamel",
+      "name": "Jardin Sidi Hmed El Kamel",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.6200147875,
+        "lon": -7.984858125
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "28250264",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "arset_el_bilk",
+      "name": "Arset El Bilk عرصة البيلك",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.624464673333332,
+        "lon": -7.9906541466666665
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "28250312",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "jardin_majorelle",
+      "name": "Jardin Majorelle حديقة ماجوريل",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.64127443809524,
+        "lon": -8.002842914285715
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "41922120",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mus_e_dar_si_sa_d",
+      "name": "Musée Dar Si Saïd متحف دار السي سعيد",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.623297530000002,
+        "lon": -7.983948890000001
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "42839736",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "cimeti_re_juif_miaara",
+      "name": "Cimetière Juif Miaara",
+      "category": "cultural",
+      "coordinates": {
+        "lat": 31.62013371071429,
+        "lon": -7.979372325
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "46584518",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "cultural",
+        "interests": [
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "jardin_de_bab_el_khemis",
+      "name": "Jardin de Bab el Khemis",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.641254413793103,
+        "lon": -7.987393934482759
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "46719501",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "royal_residence_garden",
+      "name": "Royal residence garden",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.61404852307692,
+        "lon": -7.980939015384616
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "46735664",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bijouterie_ouadia",
+      "name": "Bijouterie Ouadia",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.620599759999998,
+        "lon": -7.98489478
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "47057124",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "park_harti",
+      "name": "Park Harti",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.630368600000004,
+        "lon": -8.0102709
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "58120142",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "dar_el_bacha",
+      "name": "Dar El Bacha دار الباشا",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.629753649999998,
+        "lon": -7.992905723913043
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "102739972",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "place_el_mourabitene",
+      "name": "Place El Mourabitene",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.634549833333335,
+        "lon": -8.000501651515151
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "108641671",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_nkob",
+      "name": "Bab Nkob",
+      "category": "architecture",
+      "coordinates": {
+        "lat": 31.628366716666665,
+        "lon": -8.000440566666667
+      },
+      "interests": [
+        "architecture",
+        "history",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "126153254",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "architecture",
+        "interests": [
+          "architecture",
+          "history",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_doukkala",
+      "name": "Bab Doukkala",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.634016290909088,
+        "lon": -7.999045772727272
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "126153361",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "cyber_parc_arsat_moulay_abdeslam",
+      "name": "Cyber Parc Arsat Moulay Abdeslam",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.62708456530612,
+        "lon": -7.999662167346939
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "126302813",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "ouled_ben_sebaa",
+      "name": "Ouled Ben sebaa",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.61849374,
+        "lon": -7.99218548
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "126306375",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "jardins_de_la_mamounia",
+      "name": "Jardins de La Mamounia",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.62011931917808,
+        "lon": -7.996731865753424
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "126306407",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mus_e_berb_re",
+      "name": "Musée Berbère",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.641888323076923,
+        "lon": -8.00284526153846
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "131716196",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "jardin_sidi_mimoun",
+      "name": "Jardin Sidi Mimoun",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.62179267096774,
+        "lon": -7.9924185612903225
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "217754578",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "lalla_zahra_bin_alkouch",
+      "name": "Lalla Zahra Bin Alkouch",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.624788360000004,
+        "lon": -7.992976199999999
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "328777817",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "parc_lalla_hasna",
+      "name": "Parc Lalla Hasna",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.62293051612903,
+        "lon": -7.995128638709677
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "364290838",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "marche_central",
+      "name": "Marche Central",
+      "category": "market",
+      "coordinates": {
+        "lat": 31.633649796428568,
+        "lon": -8.006547664285714
+      },
+      "interests": [
+        "shopping",
+        "culture",
+        "food"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "369523444",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "market",
+        "interests": [
+          "shopping",
+          "culture",
+          "food"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "koutoubia_gardens",
+      "name": "Koutoubia Gardens",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.62296666551724,
+        "lon": -7.993320810344827
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "435129470",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "le_jardin_secret",
+      "name": "Le Jardin Secret",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.630881125,
+        "lon": -7.989953159090908
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "448190360",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mus_e_jama_el_fna_du_patrimoine_immat_riel",
+      "name": "Musée Jamaâ el-Fna du patrimoine immatériel",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.62508508181818,
+        "lon": -7.989183409090909
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "476368906",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_sfej",
+      "name": "Sidi Sfej",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.63566872,
+        "lon": -7.971513
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "572370684",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "almoravid_koubba",
+      "name": "Almoravid Koubba القبة المرابطية",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.63145856,
+        "lon": -7.98717376
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "614070192",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "mus_e_yves_saint_laurent",
+      "name": "Musée Yves Saint Laurent",
+      "category": "museum",
+      "coordinates": {
+        "lat": 31.642582576,
+        "lon": -8.00324358
+      },
+      "interests": [
+        "culture",
+        "history",
+        "architecture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "672043449",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "museum",
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "jardin_des_agrumes",
+      "name": "Jardin des agrumes",
+      "category": "nature",
+      "coordinates": {
+        "lat": 31.64009448,
+        "lon": -8.00280494
+      },
+      "interests": [
+        "nature",
+        "relaxation"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "672045278",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "nature",
+        "interests": [
+          "nature",
+          "relaxation"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_jabr",
+      "name": "Sidi Jabr",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.633471880000002,
+        "lon": -7.97618424
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "755654849",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_barbouchi",
+      "name": "Sidi Barbouchi",
+      "category": "restaurant",
+      "coordinates": {
+        "lat": 31.63976958,
+        "lon": -7.985636479999999
+      },
+      "interests": [
+        "food",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "755946162",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "restaurant",
+        "interests": [
+          "food",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_ech_chiffaj",
+      "name": "Sidi Ech Chiffaj",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.635674719999997,
+        "lon": -7.9792169
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "755946163",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_ahmed_bin_mohammed",
+      "name": "Sidi Ahmed Bin Mohammed",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6321206,
+        "lon": -7.98907626
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "758439829",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_abdelaziz_amsfah",
+      "name": "Sidi Abdelaziz Amsfah",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6323942,
+        "lon": -7.9888882
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "758439830",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_bou_amar",
+      "name": "Sidi Bou 'Amar",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.63377908,
+        "lon": -7.99291432
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "758755656",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_am_ra",
+      "name": "Sidi 'Amâra",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.60956072,
+        "lon": -7.98947448
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "759444136",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "lalla_fatima_al_nasiriyah",
+      "name": "Lalla Fatima al Nasiriyah",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.61506478,
+        "lon": -7.99036126
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "759444137",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_souhaili",
+      "name": "Sidi Souhaili",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.61773574,
+        "lon": -7.992694
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "759444138",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "sidi_ali_bil_kasim",
+      "name": "Sidi Ali Bil Kasim",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.624719419999998,
+        "lon": -7.995358540000001
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "1349808882",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    },
+    {
+      "id": "bab_hmar",
+      "name": "Bab Hmar",
+      "category": "historical_place",
+      "coordinates": {
+        "lat": 31.6146143,
+        "lon": -7.976340039999999
+      },
+      "interests": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "visit_duration_min": null,
+      "ticket_price_mad": null,
+      "opening_hours": null,
+      "accessibility": {
+        "wheelchair": null
+      },
+      "source": {
+        "provider": "OpenStreetMap",
+        "source_id": "1447124273",
+        "retrieved_at": "2026-12-05",
+        "last_verified_at": null,
+        "license": "ODbL"
+      },
+      "classification": {
+        "category": "historical_place",
+        "interests": [
+          "history",
+          "architecture",
+          "culture"
+        ],
+        "method": "rule_based_osm_tags",
+        "confidence": null
+      }
+    }
+  ]
+}
